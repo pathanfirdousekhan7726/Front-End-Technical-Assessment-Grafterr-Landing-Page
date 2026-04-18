@@ -1,0 +1,90 @@
+{
+  "navigation": {
+    "logo": {
+      "src": "/images/logo.svg",
+      "alt": "Grafterr"
+    },
+    "links": [
+      { "id": "products", "label": "Products", "href": "#products" },
+      { "id": "solutions", "label": "Solutions", "href": "#solutions" }
+    ],
+    "cta": {
+      "label": "Get Started",
+      "href": "#get-started"
+    }
+  },
+  "hero": {
+    "headlinePrefix": "The leading",
+    "headlineGradient": "technology provider",
+    "headlineSuffix": "for restaurants",
+    "subheadline": "Streamline your operations, delight your guests, and grow your restaurant business with our all-in-one platform built for modern hospitality.",
+    "cta": {
+      "label": "Start Free Trial",
+      "href": "#trial"
+    },
+    "decorativeShapes": [
+      {
+        "id": "shape-circle",
+        "type": "circle",
+        "color": "#2DD4BF",
+        "size": 120,
+        "position": { "top": "10%", "right": "8%" }
+      },
+      {
+        "id": "shape-rect",
+        "type": "rectangle",
+        "color": "#FB923C",
+        "width": 80,
+        "height": 130,
+        "position": { "bottom": "15%", "right": "4%" }
+      },
+      {
+        "id": "shape-circle-sm",
+        "type": "circle",
+        "color": "#2DD4BF",
+        "size": 60,
+        "position": { "top": "55%", "left": "2%" }
+      }
+    ]
+  },
+  "featuresSection": {
+    "title": "Everything you need to",
+    "titleAccent": "grow your business",
+    "subtitle": "Powerful tools designed specifically for the restaurant industry",
+    "products": [
+      {
+        "id": "pos",
+        "name": "Point of Sale",
+        "description": "A fast, intuitive POS system built for the pace of restaurant service. Handle orders, splits, and payments seamlessly during peak hours.",
+        "features": ["Table management", "Split billing", "Offline mode", "Real-time reporting"],
+        "image": "/images/pos.svg",
+        "accentColor": "#3B82F6"
+      },
+      {
+        "id": "self-service",
+        "name": "Self-Service",
+        "description": "Empower guests to order and pay on their own terms. Reduce wait times, increase order accuracy, and free up staff for better hospitality.",
+        "features": ["QR ordering", "Kiosk support", "Upsell prompts", "Multi-language"],
+        "image": "/images/self-service.svg",
+        "accentColor": "#F97316"
+      },
+      {
+        "id": "kitchen-management",
+        "name": "Kitchen Management",
+        "description": "Optimize kitchen workflows with a smart KDS that keeps every station in sync. Reduce ticket times and minimise errors across every dish.",
+        "features": ["Live KDS display", "Priority routing", "Prep time tracking", "Allergen alerts"],
+        "image": "/images/kitchen.svg",
+        "accentColor": "#2DD4BF"
+      }
+    ]
+  },
+  "carousel": {
+    "itemsPerView": {
+      "mobile": 1,
+      "tablet": 2,
+      "desktop": 3
+    },
+    "showArrows": true,
+    "transitionDuration": 300
+  }
+}

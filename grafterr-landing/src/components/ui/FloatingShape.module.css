@@ -1,0 +1,30 @@
+.shape {
+  position: absolute;
+  background-color: var(--shape-color);
+  opacity: 0.18;
+  pointer-events: none;
+  animation: float 6s ease-in-out infinite;
+  animation-delay: var(--anim-delay, 0s);
+  filter: blur(1px);
+  z-index: 0;
+}
+
+.circle {
+  border-radius: 50%;
+}
+
+.rectangle {
+  border-radius: 16px;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  33% {
+    transform: translateY(-18px) rotate(3deg);
+  }
+  66% {
+    transform: translateY(8px) rotate(-2deg);
+  }
+}
